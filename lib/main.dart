@@ -66,7 +66,7 @@ Slider(
       degre=value;});
   },
 ),
-Text("Le degre choisi est: ${degre.toStringAsFixed(0)}"),
+Text("Le degre choisi est: ${degre.toStringAsFixed(0)}°"),
 ],
 )
  ),
