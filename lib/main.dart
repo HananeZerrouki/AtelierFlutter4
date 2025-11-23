@@ -29,18 +29,26 @@ class _MyWidgetState extends State<MyWidget> {
                 fontSize: 20,// taille des police de notre texte est 20
                 fontWeight: FontWeight.bold )
               ),
-              ElevatedButton(
-                onPressed:(){
-                  setState((){
-                    compteur ++;
-                  });
-                  },
-                  child: Text("Incrementer"),
+
+Row(
+  mainAxisAlignment: MainAxisAlignment.center,
+  children: [
+    ElevatedButton(onPressed:() {setState((){compteur--;});},
+    child: Text("-")),
+    SizedBox(width: 10),
+    ElevatedButton(onPressed:() {setState((){compteur=0;});},
+    child: Text("Reinitialiser")),
+    SizedBox(width: 10),
+
+     ElevatedButton(onPressed:(){setState((){compteur ++; });},
+                  child: Text("+"),
                   
-              )
-            ],
-          ),
-          ),
+              ),
+               ],
+)
+],
+)
+ ),
     ),
     );
   }
