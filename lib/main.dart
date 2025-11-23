@@ -18,6 +18,14 @@ class _MyWidgetState extends State<MyWidget> {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
+        appBar: AppBar(
+           backgroundColor: Colors.green, //la fond de appBar sera vert 
+          title:Center(child:Text("StatefulWidget",
+        style: TextStyle(
+                color:Colors.blue,//couleur de texte jaune 
+                fontSize: 20,// taille des police de notre texte est 20
+                fontWeight: FontWeight.bold ),
+        ),)),
         body: Center(
           child: Column(
 
