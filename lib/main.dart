@@ -12,15 +12,32 @@ class MyWidget extends StatefulWidget {
 }
 
 class _MyWidgetState extends State<MyWidget> {
+  int compteur = 0;
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
         body: Center(
           child: Column(
+
             mainAxisAlignment: MainAxisAlignment.center,
             children:[
               Text("Atelier Flutter 4 - StatefulWidget"),
+              Text("La valeur du compteur est : $compteur",
+              style: TextStyle(
+                color:Colors.brown,//couleur marron 
+                fontSize: 20,// taille des police de notre texte est 20
+                fontWeight: FontWeight.bold )
+              ),
+              ElevatedButton(
+                onPressed:(){
+                  setState((){
+                    compteur ++;
+                  });
+                  },
+                  child: Text("Incrementer"),
+                  
+              )
             ],
           ),
           ),
